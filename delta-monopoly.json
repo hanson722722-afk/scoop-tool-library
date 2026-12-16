@@ -1,20 +1,36 @@
 {
-    "version": "1.0.6",
-    "description": "適用於 Windows 的 Delta Monopoly（三角洲大富翁）遊戲。",
+    "version": "1.0.7",
+    "description": "Delta Monopoly - A custom Monopoly board game.",
     "homepage": "https://github.com/hanson722722-afk/delta-monopoly",
     "license": "MIT",
-    "url": "https://github.com/hanson722722-afk/delta-monopoly/releases/download/1.0.6/Delta-Monopoly-Portable-1.0.6.exe",
-    "hash": "5a94f01a46ba9dd4743da03f4447629f98e6d76961d2427a3049430c7034efbd",
+    "url": "https://github.com/hanson722722-afk/delta-monopoly/releases/download/1.0.7/Delta-Monopoly-Portable-1.0.7.exe",
+    "hash": "150bfec19449f387f9dd0d2878f260d3a93857a1d2531ea4cad31bfe34f23d68",
     "bin": [
         [
-            "Delta-Monopoly-Portable-1.0.6.exe",
+            "Delta-Monopoly-Portable-1.0.7.exe",
             "delta-monopoly"
         ]
     ],
     "shortcuts": [
         [
-            "Delta-Monopoly-Portable-1.0.6.exe",
+            "Delta-Monopoly-Portable-1.0.7.exe",
             "Delta Monopoly"
         ]
-    ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/hanson722722-afk/delta-monopoly/releases/download/$version/Delta-Monopoly-Portable-$version.exe",
+        "bin": [
+            [
+                "Delta-Monopoly-Portable-$version.exe",
+                "delta-monopoly"
+            ]
+        ],
+        "shortcuts": [
+            [
+                "Delta-Monopoly-Portable-$version.exe",
+                "Delta Monopoly"
+            ]
+        ]
+    }
 }
