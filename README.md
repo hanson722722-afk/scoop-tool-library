@@ -43,3 +43,4 @@ scoop update *
 
 Set-Clipboard -Value $readmeText
 Write-Host "已成功複製 scoop-tool-library 的完整 README.md 文案到剪貼簿！" -ForegroundColor Green
+
