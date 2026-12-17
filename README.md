@@ -22,7 +22,7 @@ scoop bucket add tool-library https://github.com/hanson722722-afk/scoop-tool-lib
 | Package ID | Name | Version | Description | Install Command |
 | :--- | :--- | :--- | :--- | :--- |
 | `delta-monopoly` | **Delta Monopoly** | 1.0.7 | A lightweight, portable Monopoly board game for Windows. | `scoop install delta-monopoly` |
-| `version-peek` | **Version Peek** | 1.0.0 | A lightweight Windows utility to inspect `.exe` version metadata. | `scoop install version-peek` |
+| `version-peek` | **Version Peek** | 1.0.0 | A lightweight Windows utility to inspect `.exe` version metadata. | `scoop install version-peek` | 
 
 ---
 
