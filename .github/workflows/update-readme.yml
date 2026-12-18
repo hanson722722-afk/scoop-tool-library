@@ -19,9 +19,8 @@ jobs:
 
       - name: Generate README from JSON manifests
         run: |
-          python3 - << 'EOF'
+          python3 -c '
           import glob, json, os
-
           files = sorted(glob.glob("*.json") + glob.glob("bucket/*.json"))
           rows = []
           for f in files:
@@ -33,47 +32,45 @@ jobs:
               home = data.get("homepage", "")
               title = pkg_id.replace("-", " ").title()
               name_col = f"[**{title}**]({home})" if home else f"**{title}**"
-              rows.append(f"| `{pkg_id}` | {name_col} | `{ver}` | {desc} | `scoop install {pkg_id}` |")
-
+              rows.append(f"| {pkg_id} | {name_col} | {ver} | {desc} | scoop install {pkg_id} |")
           count = len(rows)
           table_body = "\n".join(rows) if rows else "| - | No packages yet | - | - | - |"
-
-          readme = f"""# 🧰 Scoop Tool Library
-
-          [![Scoop Bucket](https://img.shields.io/badge/Scoop-Bucket-8957e5?style=for-the-badge&logo=windows)](https://github.com/hanson722722-afk/scoop-tool-library)
-          [![Packages](https://img.shields.io/badge/Packages-{count}-8957e5?style=for-the-badge)](https://github.com/hanson722722-afk/scoop-tool-library)
-
-          A curated personal [Scoop](https://scoop.sh) bucket maintained by **Chiikawa** (`hanson722722-afk`). This package list is automatically generated whenever manifests are added or updated.
-
-          ---
-
-          ## 🚀 Add This Bucket
-
-          ```powershell
-          scoop bucket add tool-library https://github.com/hanson722722-afk/scoop-tool-library
-          ```
-
-          ---
-
-          ## 📦 Available Packages ({count})
-
-          | Package ID | Name | Version | Description | Install Command |
-          | :--- | :--- | :--- | :--- | :--- |
-          {table_body}
-
-          ---
-
-          ## 🔄 Updating Packages
-
-          ```powershell
-          scoop update
-          scoop update *
-          ```
-          """
-          lines = [line[10:] if line.startswith("          ") else line for line in readme.splitlines()]
+          lines = [
+              "# 🧰 Scoop Tool Library",
+              "",
+              f"[![Scoop Bucket](https://img.shields.io/badge/Scoop-Bucket-8957e5?style=for-the-badge&logo=windows)](https://github.com/hanson722722-afk/scoop-tool-library)",
+              f"[![Packages](https://img.shields.io/badge/Packages-{count}-8957e5?style=for-the-badge)](https://github.com/hanson722722-afk/scoop-tool-library)",
+              "",
+              "A curated personal [Scoop](https://scoop.sh) bucket maintained by **Chiikawa** (hanson722722-afk). This package list is automatically generated whenever manifests are added or updated.",
+              "",
+              "---",
+              "",
+              "## 🚀 Add This Bucket",
+              "",
+              "```powershell",
+              "scoop bucket add tool-library https://github.com/hanson722722-afk/scoop-tool-library",
+              "```",
+              "",
+              "---",
+              "",
+              f"## 📦 Available Packages ({count})",
+              "",
+              "| Package ID | Name | Version | Description | Install Command |",
+              "| :--- | :--- | :--- | :--- | :--- |",
+              table_body,
+              "",
+              "---",
+              "",
+              "## 🔄 Updating Packages",
+              "",
+              "```powershell",
+              "scoop update",
+              "scoop update *",
+              "```"
+          ]
           with open("README.md", "w", encoding="utf-8") as out:
               out.write("\n".join(lines) + "\n")
-          EOF
+          '
 
       - name: Commit and push README
         run: |
