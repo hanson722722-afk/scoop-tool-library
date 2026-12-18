@@ -1,0 +1,18 @@
+{
+    "version":  "10.0.0.4298",
+    "description":  "All-in-one video editor and graphic design tool driven by AI.",
+    "homepage":  "https://www.capcut.com/",
+    "license":  "Proprietary",
+    "url":  "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4298_capcutpc_0_creatortool.exe#/dl.exe",
+    "hash":  "caa8bd7d69dc39b981400c0655509abc1d59f75f0102da0134cbec35ebc0d7b3",
+    "installer":  {
+                      "script":  "Start-Process -FilePath \"$dir\\dl.exe\" -ArgumentList \"/silent_install=1\", \"/install_path=`\"$dir`\"\" -Wait"
+                  },
+    "bin":  "CapCut.exe",
+    "shortcuts":  [
+                      [
+                          "CapCut.exe",
+                          "CapCut"
+                      ]
+                  ]
+}
