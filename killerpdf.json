@@ -1,0 +1,15 @@
+{
+    "version":  "1.9.11",
+    "description":  "A lightweight, fast, and portable PDF viewer and utility for Windows.",
+    "homepage":  "https://thekiller.net",
+    "license":  "Proprietary",
+    "url":  "https://github.com/SteveTheKiller/KillerPDF/releases/latest/download/KillerPDF-Portable.exe#/KillerPDF.exe",
+    "hash":  "a74944fe36c75f7ae85b8273ba2f7fa8d842ee2029e431c3dfd1645adebb4b8d",
+    "bin":  "KillerPDF.exe",
+    "shortcuts":  [
+                      [
+                          "KillerPDF.exe",
+                          "KillerPDF"
+                      ]
+                  ]
+}
