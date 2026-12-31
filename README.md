@@ -1,7 +1,7 @@
 # 🧰 Scoop Tool Library
 
 [![Scoop Bucket](https://img.shields.io/badge/Scoop-Bucket-8957e5?style=for-the-badge&logo=windows)](https://github.com/hanson722722-afk/scoop-tool-library)
-[![Packages](https://img.shields.io/badge/Packages-7-8957e5?style=for-the-badge)](https://github.com/hanson722722-afk/scoop-tool-library)
+[![Packages](https://img.shields.io/badge/Packages-8-8957e5?style=for-the-badge)](https://github.com/hanson722722-afk/scoop-tool-library)
 
 A curated personal [Scoop](https://scoop.sh) bucket maintained by **Chiikawa** (hanson722722-afk). This package list is automatically generated whenever manifests are added or updated.
 
@@ -15,10 +15,11 @@ scoop bucket add tool-library https://github.com/hanson722722-afk/scoop-tool-lib
 
 ---
 
-## 📦 Available Packages (7)
+## 📦 Available Packages (8)
 
 | Package ID | Name | Version | Description | Install Command |
 | :--- | :--- | :--- | :--- | :--- |
+| bigjpg | [**Bigjpg**](https://bigjpg.com/) | 0.2 | AI-powered lossless image enlarger using Deep Convolutional Neural Networks. | scoop install bigjpg |
 | capcut | [**Capcut**](https://www.capcut.com/) | 10.0.0.4298 | All-in-one video editor and graphic design tool driven by AI. | scoop install capcut |
 | delta-monopoly | [**Delta Monopoly**](https://github.com/hanson722722-afk/delta-monopoly) | 1.0.7 | Delta Monopoly - A custom Monopoly board game. | scoop install delta-monopoly |
 | killerpdf | [**Killerpdf**](https://thekiller.net) | 1.9.11 | A lightweight, fast, and portable PDF viewer and utility for Windows. | scoop install killerpdf |
