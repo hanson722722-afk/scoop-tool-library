@@ -1,0 +1,22 @@
+{
+    "version": "0.2",
+    "description": "AI-powered lossless image enlarger using Deep Convolutional Neural Networks.",
+    "homepage": "https://bigjpg.com/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://bigjpg.com/terms"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://app.yesjpg.com/model/Bigjpg-Windows-x64-0.2.zip?build=7#/dl.zip",
+            "hash": "453d6618fe9f7d5e3b9d6f2e74f0c619f7ab62ae593e9e138cffd700d9c43238"
+        }
+    },
+    "bin": "Bigjpg.exe",
+    "shortcuts": [
+        [
+            "Bigjpg.exe",
+            "Bigjpg"
+        ]
+    ]
+}
